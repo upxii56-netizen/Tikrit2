@@ -1,9 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+    <!-- ✅ مهم: حتى يشتغل على GitHub Pages داخل مجلد /Tikrit2/ -->
+    <base href="/Tikrit2/" />
+
     <title>FreeTikrit | فري تكريت</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -91,8 +94,10 @@
       }
     </script>
 
-<link rel="stylesheet" href="/index.css">
-  <script type="importmap">
+    <!-- ✅ خليته بدون / بالبداية حتى يصير /Tikrit2/index.css تلقائياً -->
+    <link rel="stylesheet" href="index.css">
+
+    <script type="importmap">
 {
   "imports": {
     "react": "https://esm.sh/react@^19.2.3",
@@ -100,10 +105,13 @@
     "react/": "https://esm.sh/react@^19.2.3/"
   }
 }
-</script>
-  <script type="module" crossorigin src="/assets/index-CTGaxDWI.js"></script>
-</head>
+    </script>
+
+    <!-- ✅ خليته بدون / بالبداية حتى يصير /Tikrit2/assets/... تلقائياً -->
+    <script type="module" crossorigin src="assets/index-CTGaxDWI.js"></script>
+  </head>
+
   <body>
     <div id="root"></div>
-</body>
+  </body>
 </html>
